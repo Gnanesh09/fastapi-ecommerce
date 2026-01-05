@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 999.99,
+      "description": "A high-performance laptop suitable for all your computing needs."
+    },
+    {
+      "id": 2,
+      "name": "Smartphone",
+      "price": 499.99,
+      "description": "A sleek smartphone with the latest features and a stunning display."
+    },
+    {
+      "id": 3,
+      "name": "Headphones",
+      "price": 199.99,
+      "description": "Noise-cancelling headphones for an immersive audio experience."
+    }
+  ]
+}
